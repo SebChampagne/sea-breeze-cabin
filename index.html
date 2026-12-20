@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sea Breeze Cabin guest guide</title>
+<meta name="claude:search" content="A guest guide for a two-bedroom vacation cabin on a tropical island, organised in tabs: welcome, arrival, the house, house rules, things to do nearby, and answers to common questions, check-out and contact. It has a search box to find answers across all tabs and a route video. It opens on a full-width aerial photo of turquoise water with the cabin's sun logo, in turquoise and sand tones. Also called a digital house manual or welcome book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf7f1,#0b2a31);--ink:light-dark(#12323a,#eef6f5);--soft:light-dark(#4a6168,#b5cccc);
+--sea:light-dark(#0f8aa3,#3fc1d6);--sand:light-dark(#f1e4d3,#123842);--sandink:light-dark(#9a6537,#e0b48a);
+--card:light-dark(#ffffff,#0f3640);--line:light-dark(#e6dccd,#1d4a55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Josefin Sans","Gill Sans",sans-serif;font-weight:600;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(32px,5vw,48px)}h3{font-size:22px;margin-top:1.4em}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--sea)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,720px);display:grid;place-items:center;text-align:center;color:#fff;
+background:#0b4a58 url(img/aerial.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,30,38,.15),rgba(4,30,38,.55))}
+.hero>div{position:relative;padding:48px 16px}
+.hero img{width:min(420px,78vw);margin:0 auto 18px;filter:drop-shadow(0 2px 12px rgba(0,0,0,.35))}
+.hero p{margin:0 auto;font-size:clamp(17px,2.2vw,21px);max-width:36ch;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+
+/* tabs */
+nav{position:sticky;top:0;z-index:5;background:var(--sea);}
+nav .navin{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1 1 560px}
+.search{position:relative;flex:1 1 240px;max-width:320px;padding:8px 0}
+@media(max-width:700px){.search{max-width:none}}
+.search input{width:100%;font:16px "Nunito Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:0;background:#fff;color:#12323a}
+.search input:focus-visible{outline:3px solid #ffd9a8;outline-offset:1px}
+#res{position:absolute;right:0;left:0;top:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-height:60vh;overflow:auto;z-index:9}
+#res button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 16px;font-weight:400;min-height:44px}
+#res button:hover,#res button:focus-visible{background:var(--sand);outline:0}
+#res b{display:block;font-weight:700}#res small{color:var(--sandink);font-weight:700}
+#res p{margin:8px 16px;color:var(--soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hit{animation:hit 2s ease-out}@keyframes hit{from{box-shadow:0 0 0 4px var(--sea)}to{box-shadow:0 0 0 4px transparent}}
+@media(prefers-reduced-motion:reduce){.hit{animation:none;outline:3px solid var(--sea)}}
+.route{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:start;margin:28px 0}
+@media(max-width:640px){.route{grid-template-columns:minmax(0,1fr)}}
+.route video{width:100%;max-width:320px;aspect-ratio:9/16;border-radius:8px;background:#0b3a45}
+nav a{flex:none;color:#fff;text-decoration:none;font:600 16px "Josefin Sans",sans-serif;padding:16px 14px 13px;border-bottom:3px solid transparent;opacity:.85}
+nav a:hover{opacity:1}
+nav a[aria-current]{opacity:1;border-color:#fff}
+nav a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+:root[data-theme=dark] nav,:root:not([data-theme=light]) nav{background:light-dark(#0f8aa3,#0d5f70)}
+
+section{display:none;padding-block:clamp(32px,5vw,64px)}
+section.on{display:block}
+.lead{font-size:clamp(18px,2vw,20px);color:var(--soft)}
+
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.split img{border-radius:6px;width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:2px;background:var(--line);border-radius:6px;overflow:hidden;margin:28px 0}
+.facts div{background:var(--sand);padding:18px}
+.facts b{display:block;font:600 30px/1 "Josefin Sans",sans-serif;color:var(--sandink);margin-bottom:6px}
+
+.band{background:var(--sand)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.steps i{font-style:normal;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sea);color:#fff;font:600 18px "Josefin Sans",sans-serif}
+.steps h4{margin:2px 0 4px;font:600 19px "Josefin Sans",sans-serif}
+.steps p{margin:0}
+
+.times{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 28px}
+.times div{background:var(--sea);color:#fff;border-radius:6px;padding:14px 22px}
+.times b{display:block;font:600 34px/1 "Josefin Sans",sans-serif}
+
+.wifi{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;background:var(--sea);color:#fff;border-radius:6px;padding:22px 26px;margin:0 0 32px}
+.wifi span{display:block;font-size:14px;opacity:.85}
+.wifi strong{font:600 26px "Josefin Sans",sans-serif}
+button{font:700 16px "Nunito Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sandink);outline-offset:2px}
+
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin:12px 0 4px}
+.gal figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.gal figcaption{font-size:14px;color:var(--soft);padding-top:6px}
+.galnav{display:flex;gap:8px}
+
+.note{border-left:4px solid var(--sandink);background:var(--card);padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0}
+.note p:last-child{margin:0}
+
+.rules{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.rules b{display:block;font:600 18px "Josefin Sans",sans-serif;margin-bottom:2px}
+
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:12px}
+.places article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column}
+.places h4{margin:0 0 2px;font:600 21px "Josefin Sans",sans-serif}
+.places .tag{color:var(--sandink);font-weight:700;font-size:14px;margin-bottom:8px}
+.places p{margin:0 0 10px;flex:1}
+.places a{font-weight:700;overflow-wrap:anywhere}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:6px;overflow:hidden}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
+.contact>div{background:var(--sea);color:#fff;padding:clamp(24px,4vw,44px)}
+.contact img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.contact .num{font:600 clamp(28px,4vw,40px)/1.1 "Josefin Sans",sans-serif;margin:6px 0 16px}
+.contact a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;background:#fff;color:#0b4a58;font-weight:700;text-decoration:none}
+
+.faq{display:grid;gap:8px}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px}
+summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px}
+summary:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+details p{margin:0;padding:0 18px 16px 36px}
+summary::marker{color:var(--sea)}
+details[open] summary{color:var(--sea)}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,4vw,48px);align-items:start}
+.side>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;position:sticky;top:90px}
+.pics{display:grid;gap:14px}.pics img{width:100%;border-radius:6px;aspect-ratio:4/5;object-fit:cover}.pics img+img{aspect-ratio:4/3}
+@media(max-width:820px){.pics{grid-template-columns:repeat(3,minmax(0,1fr))}.pics img,.pics img+img{aspect-ratio:1}}
+.side.mid{align-items:center}.side.mid>img{position:static}
+@media(max-width:820px){.side{grid-template-columns:minmax(0,1fr)}.side>img{position:static;aspect-ratio:3/2}}
+.wide{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:6px;margin:8px 0 20px}
+footer{background:#0b3a45;color:#d9eeee;text-align:center;padding:40px 16px}
+footer img{width:200px;margin:0 auto 10px}
+footer p{margin:0 auto;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div>
+    <img src="img/logo-white.png" alt="Sea Breeze Cabin">
+    <p>Your guide to the cabin and to West End, Roatán. Everything you need for your stay is here.</p>
+  </div>
+</header>
+
+<nav aria-label="Guide sections"><div class="navin"><div class="scroll" id="tabs">
+  <a href="#welcome">Welcome</a>
+  <a href="#arrival">Arrival</a>
+  <a href="#house">The house</a>
+  <a href="#rules">House rules</a>
+  <a href="#explore">Explore</a>
+  <a href="#checkout">Check-out</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</div>
+<div class="search" role="search"><label for="q" class="sr">Search the guide</label><input id="q" type="search" placeholder="Search the guide: wifi, parking, water taxi..." autocomplete="off"><div id="res" hidden></div></div>
+</div></nav>
+
+<main>
+
+<!-- WELCOME -->
+<section id="welcome"><div class="wrap">
+  <div class="split">
+    <div>
+      <h2>Welcome to Sea Breeze Cabin</h2>
+      <p class="lead">A quiet cabin above the canopy, a 5-minute walk from the heart of West End.</p>
+      <p>Enjoy your morning coffee in the hammock, grill dinner on the balcony while the sky changes colour, and fall asleep to the sound of the palm trees. Beaches, dive shops, restaurants and bars are all close by, and the cabin stays calm, green and away from the noise of the main street.</p>
+      <p>This guide has everything you need: how to get here, how the house works, our favourite spots on the island and who to call.</p>
+    </div>
+    <img src="img/house.jpg" alt="The wooden cabin on stilts surrounded by jungle">
+  </div>
+  <div class="facts">
+    <div><b>2</b>bedrooms</div>
+    <div><b>2</b>bathrooms</div>
+    <div><b>5</b>guests max, with sofa bed</div>
+    <div><b>AC</b>and fans in every room</div>
+    <div><b>5 min</b>walk to West End</div>
+  </div>
+</div></section>
+
+<!-- ARRIVAL -->
+<section id="arrival"><div class="wrap">
+  <h2>Arrival</h2>
+  <div class="times">
+    <div><span>Check-in from</span><b>3:00 PM</b></div>
+    <div><span>Check-out by</span><b>10:00 AM</b></div>
+  </div>
+  <ol class="steps">
+    <li><i>1</i><div><h4>We connect you with Mirian</h4><p>A few days before your stay, Marie will introduce you to Mirian, our property manager, through Airbnb messaging. Please share your WhatsApp number so Mirian can welcome you.</p></div></li>
+    <li><i>2</i><div><h4>Airport transfer with a grocery stop</h4><p>Mirian can drive you from the airport to the cabin and stop at the grocery store on the way. The fee is in USD and agreed directly with her on WhatsApp. Taxis usually cost more and won't stop for groceries.</p></div></li>
+    <li><i>3</i><div><h4>Find the cabin</h4><p>We are in a private, calm neighbourhood just up a little hill. Take the private gravel road off the main West End road. It is near the Sunset Villa neighbourhood, but not inside it.</p></div></li>
+    <li><i>4</i><div><h4>Let yourself in</h4><p>The keys are in a lockbox outside the house. You will receive the code before your arrival.</p></div></li>
+  </ol>
+  <div class="route" id="route">
+    <video controls playsinline preload="metadata" poster="img/route-poster.jpg" src="video/route.mp4"></video>
+    <div>
+      <h3 style="margin-top:0">Watch the way from West End</h3>
+      <p>This 3-minute video follows the whole route from West End's main road up to the cabin, turn by turn, so you can't get lost.</p>
+      <p>Tip: watch it once before you arrive, and keep it handy on your phone for the drive.</p>
+    </div>
+  </div>
+  <div class="note"><p>You have the entire house to yourselves. The few locked storage spaces are private and not accessible to guests.</p></div>
+</div></section>
+
+<!-- HOUSE -->
+<section id="house"><div class="wrap">
+  <h2>The house</h2>
+  <div class="wifi">
+    <div><span>Wi-Fi network</span><strong>Filion</strong></div>
+    <div><span>Password</span><strong id="pw">Filion1996</strong></div>
+    <button id="copy" type="button">Copy password</button>
+  </div>
+
+  <h3>Take a look around</h3>
+  <div class="gal" id="gal"></div>
+  <div class="galnav"><button id="prev" type="button" aria-label="Previous photo">Previous</button><button id="next" type="button" aria-label="Next photo">Next</button></div>
+
+  <h3>Electricity on the island</h3>
+  <div class="split">
+    <div>
+      <p>Electricity on Roatán is private, which makes it expensive. We cover the first <b>$7 USD per day</b> (about $50 USD for a week). That is normally enough for 2 to 4 people using the air conditioning responsibly.</p>
+      <p>Any extra use is charged after your stay at the island rate, around $0.40 USD per kWh.</p>
+      <div class="note"><p>Power outages happen without warning on the island, and the house has no generator. Turning off the AC when you go out helps a lot.</p></div>
+    </div>
+    <img src="img/hammock.jpg" alt="Hammock on the balcony overlooking palm trees">
+  </div>
+</div></section>
+
+<!-- RULES -->
+<section id="rules"><div class="wrap">
+  <h2>House rules</h2>
+  <p class="lead">A few simple rules so everyone enjoys the cabin.</p>
+  <div class="side mid"><div>
+  <ul class="rules">
+    <li><b>Up to 5 guests</b>For groups of more than 4, there is a $10 USD fee per extra guest, per night. Please book with the right number of guests.</li>
+    <li><b>Registered guests only</b>Only the guests on the reservation may stay overnight. Guests are responsible for any visitors.</li>
+    <li><b>Smoking outside only</b>This includes vaping and e-cigarettes.</li>
+    <li><b>No pets</b>Animals are not allowed inside the property.</li>
+    <li><b>No parties or events</b>Keep it relaxed for the neighbours and the birds.</li>
+    <li><b>No commercial photography</b>This includes filming for commercial use.</li>
+    <li><b>One set of keys</b>You receive one set at check-in. A lost set costs $10 USD.</li>
+    <li><b>Take care of the place</b>Keep the house and furniture in good order and use appliances only for their intended use.</li>
+  </ul>
+  </div><img src="img/dive-descent.jpg" alt="A diver descending into the deep blue" loading="lazy"></div>
+</div></section>
+
+<!-- EXPLORE -->
+<section id="explore"><div class="wrap">
+  <h2>What's around the cabin</h2>
+  <p class="lead">West End is right at your door: restaurants, dive shops, beaches and water taxis. Here are our favourites.</p>
+  <h3>Restaurants</h3>
+  <div class="places" id="food"></div>
+  <h3>Dive shops</h3>
+  <img class="wide" src="img/dive-reef.jpg" alt="A diver exploring the reef off Roatán" loading="lazy">
+  <div class="places" id="dive"></div>
+  <h3>Beaches and day trips</h3>
+  <div class="places" id="trips"></div>
+  <img src="img/hammock-towels.jpg" alt="Hammock and dive shirts drying on the balcony after a day of diving" style="border-radius:6px;width:100%;max-height:420px;object-fit:cover;margin-top:24px">
+</div></section>
+
+<!-- CHECKOUT -->
+<section id="checkout"><div class="wrap">
+  <h2>Check-out</h2>
+  <div class="times"><div><span>Please leave by</span><b>10:00 AM</b></div></div>
+  <p class="lead">No deep cleaning needed. Just leave the place as tidy as you found it.</p>
+  <div class="side mid"><div>
+  <ol class="steps">
+    <li><i>1</i><div><h4>Dishes</h4><p>Wash the dishes by hand and give the kitchen counters a quick wipe.</p></div></li>
+    <li><i>2</i><div><h4>BBQ</h4><p>Clean the grill after use and turn off the gas valve.</p></div></li>
+    <li><i>3</i><div><h4>Beds</h4><p>No need to strip the beds. Leave the sheets as they are.</p></div></li>
+    <li><i>4</i><div><h4>Air conditioning</h4><p>Turn off all the air conditioners before you leave.</p></div></li>
+    <li><i>5</i><div><h4>Lock up</h4><p>Make sure the back door is locked, then return the keys to the lockbox outside.</p></div></li>
+  </ol>
+  </div><img src="img/dive-boat.jpg" alt="A Roatan Divers boat seen from the water" loading="lazy"></div>
+  <p style="margin-top:24px">Thank you for staying with us. We hope Roatán treated you well!</p>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <h2>Questions guests ask us</h2>
+  <div class="side mid"><div>
+  <p class="lead">The answers to the questions we get most often. Anything else? Ask Mirian.</p>
+  <h3>Getting here</h3>
+  <div class="faq">
+    <details><summary>Can we walk to the beach and restaurants?</summary><p>Yes. The cabin is about 500 m from West End's main road, where you'll find the beach, restaurants, dive shops and stores. It sits at the top of a steep gravel hill, so the walk back up takes some effort.</p></details>
+    <details><summary>Can a regular car make it up the hill?</summary><p>Yes. Regular cars and taxis make it up without a problem. On the last hill, build a little momentum and try not to brake or slow down while climbing.</p></details>
+    <details><summary>Do I have to carry my luggage up the hill?</summary><p>No. A taxi, or Mirian if she drives you, can drop you right next to the house.</p></details>
+    <details><summary>Is there an address I can put in my GPS?</summary><p>There are no exact street addresses in Roatán. Mirian will send you directions and help you find the cabin.</p></details>
+    <details><summary>Where do we park?</summary><p>Please park beside the house, not underneath it, for safety and insurance reasons.</p></details>
+    <details><summary>We're arriving by ferry. How far is it?</summary><p>Roatán has two ferry ports, and you'll need a car or a taxi from either one. Tell Mirian which port you arrive at and she can help.</p></details>
+    <details><summary>Is the cabin suitable for someone with reduced mobility?</summary><p>The hill is steep and the road is gravel, and there is no elevator. A car is strongly recommended. We can't guarantee that a mobility scooter can handle the incline.</p></details>
+  </div>
+  <h3>Getting around</h3>
+  <div class="faq">
+    <details><summary>Do we need a car?</summary><p>Not if you plan to stay in West End. For West Bay, the water taxi is easier and more fun. To explore further east, like Camp Bay, a car is recommended.</p></details>
+    <details><summary>How do water taxis work?</summary><p>Head to the dock marked “taxi boats” on the main street. No reservation needed, there is always one available. It's about $5 USD per person to West Bay. A regular taxi to West Bay costs around $10 to $20 USD.</p></details>
+    <details><summary>Where can we rent a car?</summary><p>We always rent from Autos Corporativos, right across from the airport. Book on WhatsApp and the car is ready when you land: +504 9349-8194.</p></details>
+    <details><summary>Can we rent a scooter?</summary><p>Yes, about $30 USD per day, from a shop on the main street.</p></details>
+    <details><summary>Is it safe to drive?</summary><p>Generally yes, but stay alert, especially around Coxen Hole where traffic is heavier. West End has one main road of about 2 km, busier on cruise ship days. We don't recommend leaving West End after 10 PM.</p></details>
+  </div>
+  <h3>In the house</h3>
+  <div class="faq">
+    <details><summary>What are the beds?</summary><p>One king bed, one queen bed, and the blue sofa bed in the living room, best for one adult.</p></details>
+    <details><summary>Is there air conditioning?</summary><p>Yes, in each bedroom and in the living room. The TV is in the living room too.</p></details>
+    <details><summary>Can we drink the tap water?</summary><p>No. Please don't drink the tap water. Use the water dispenser in the kitchen or buy bottled water.</p></details>
+    <details><summary>Are beach towels provided?</summary><p>Yes, beach towels are provided. Snorkel gear is not, but you can rent it at many places on the beach.</p></details>
+    <details><summary>We need more sheets or something is missing.</summary><p>Just ask Mirian on WhatsApp and she'll take care of it.</p></details>
+    <details><summary>How does electricity work for a short stay?</summary><p>We include $7 USD per day, so a 2-night stay includes $14 USD. Any extra is billed after your stay through Airbnb.</p></details>
+  </div>
+  <h3>Island life</h3>
+  <div class="faq">
+    <details><summary>Where do we buy groceries?</summary><p>Eldon's in Coxen Hole is the big supermarket, and there are several small markets on West End's main street.</p></details>
+    <details><summary>Dollars or lempiras?</summary><p>US dollars are preferred, but lempiras are accepted everywhere.</p></details>
+    <details><summary>Are there mosquitoes?</summary><p>Yes, mostly in the evening. Bring repellent.</p></details>
+  </div>
+  <h3>Your booking</h3>
+  <div class="faq">
+    <details><summary>Can we check in early or check out late?</summary><p>Only when there is no other guest arriving or leaving the same day, since the cleaning team needs time between stays. Ask us and we'll check.</p></details>
+    <details><summary>Can we extend our stay?</summary><p>If the dates are free, yes. We'll send you a reservation change through Airbnb.</p></details>
+    <details><summary>Can we book directly, outside Airbnb?</summary><p>No, all bookings go through Airbnb.</p></details>
+  </div>
+  </div><div class="pics">
+    <img src="img/dive-selfie.jpg" alt="Two smiling divers giving the shaka sign underwater" loading="lazy">
+    <img src="img/house.jpg" alt="The cabin on stilts in the jungle" loading="lazy">
+    <img src="img/lounge.jpg" alt="Outdoor lounge on the balcony" loading="lazy">
+    <img src="img/view.jpg" alt="Evening view over the jungle from the cabin" loading="lazy">
+    <img src="img/deck-long.jpg" alt="The long wooden balcony with hammock and BBQ" loading="lazy">
+    <img src="img/master.jpg" alt="Main bedroom with a view of the sea" loading="lazy">
+  </div></div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div>
+      <p>For anything at all during your stay, contact Mirian first. She lives on the island, knows the house and will reach us if needed.</p>
+      <span>Mirian E Banks, property manager</span>
+      <div class="num">+504 3246 3436</div>
+      <a class="btn" href="https://wa.me/50432463436">Message on WhatsApp</a>
+      <p style="margin-top:22px">Emergency services in Honduras: <b>911</b></p>
+    </div>
+    <img src="img/sunset.jpg" alt="Guests toasting at sunset on the balcony">
+  </div>
+</div></section>
+
+</main>
+
+<footer>
+  <img src="img/logo-white.png" alt="Sea Breeze Cabin">
+  <p>Relax, dive, and enjoy life. West End, Roatán, Honduras.</p>
+</footer>
+
+<script>
+{
+const photos=[
+ ['master','Main bedroom with a view of the sea'],
+ ['bath','Main bathroom'],
+ ['second','Second bedroom'],
+ ['living','Living room'],
+ ['dining','Dining area and kitchen'],
+ ['kitchen','Fully equipped kitchen'],
+ ['coffee','Coffee maker for slow mornings'],
+ ['towels','Fresh towels for the beach'],
+ ['deck','Balcony with BBQ and hammock'],
+ ['lounge','Outdoor lounge'],
+ ['view','Evening view over the jungle']
+];
+const gal=document.getElementById('gal');
+gal.innerHTML=photos.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const step=d=>gal.scrollBy({left:d*gal.firstElementChild.offsetWidth+d*12,behavior:'smooth'});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+gal.tabIndex=0;
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=p=>`<article><h4>${esc(p.n)}</h4><div class="tag">${esc(p.t)}</div><p>${esc(p.d)}</p>${p.tel?`<div>Tel. ${esc(p.tel)}</div>`:''}${p.u?`<a href="${esc(p.u)}">${esc(p.l)}</a>`:''}</article>`;
+document.getElementById('food').innerHTML=[
+ {n:'The Drunken Sailor',t:'Italian, West End',d:'Great Italian food right in West End. The pizza and the pasta are excellent.',tel:'+504 9589-5220',u:'https://www.facebook.com/drunkensailor.we',l:'Facebook page'},
+ {n:'Thai Blue Elephant',t:'Thai, sea view',d:'Exceptional hospitality and Thai cuisine, with a view of the sea. Good to know: the tip is included in the bill.',tel:'+504 9777-4040',u:'https://www.tripadvisor.com/Restaurant_Review-g292019-d14993318-Reviews-Thai_Blue_Elephant-Roatan_Bay_Islands.html',l:'See on Tripadvisor'},
+ {n:'Roatan Oasis',t:'Mediterranean',d:'Probably the best hospitality on the island: impeccable service and outstanding Mediterranean food. The owner is a gem.',u:'https://roatanoasis.com',l:'roatanoasis.com'},
+ {n:'Argentinian Grill',t:'Grill, West End',d:'A real must. Meat straight off the grill, and an excellent espresso martini.'},
+ {n:'Silversides',t:'Cocktails on Main Street',d:'On a second floor right in the middle of West End\'s main street. Soak up the atmosphere and unwind with a good cocktail after a day of diving.',u:'https://roatansilversides.com',l:'roatansilversides.com'}
+].map(card).join('');
+document.getElementById('dive').innerHTML=[
+ {n:'Roatan Divers',t:'Beginner to pro',d:'Professional and well supervised. A great choice whatever your level.',u:'https://roatandivers.com',l:'roatandivers.com'},
+ {n:'Reef Gliders',t:'For advanced divers',d:'A relaxed shop for experienced divers who want to explore at their own pace.',u:'https://reefgliders.com',l:'reefgliders.com'}
+ ].map(card).join('');
+document.getElementById('trips').innerHTML=[
+ {n:'Beaches',t:'West End to West Bay',d:'From West End to West Bay there is a lot to discover. Snorkel, dive, or just relax in the ocean breeze.'},
+ {n:'Water taxis',t:'West End to West Bay',d:'Hop on a local water taxi for a day at West Bay, and don\'t miss the sunset on your way back.'},
+ {n:'Autos Corporativos',t:'Car rental',d:'Right across from the airport. Book on WhatsApp and your car is ready when you land.',tel:'+504 9349-8194',u:'https://wa.me/50493498194',l:'Message on WhatsApp'},
+ {n:'Airport transfer',t:'With Mirian',d:'From the airport to the cabin with a grocery stop on the way. See the Arrival tab.'}
+].map(card).join('');
+
+const copy=document.getElementById('copy');
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('Filion1996');copy.textContent='Copied'}catch(e){copy.textContent='Copy failed, select it above'}setTimeout(()=>copy.textContent='Copy password',2200)});
+
+const ids=['welcome','arrival','house','rules','explore','checkout','faq','contact'];
+const show=jump=>{const h=location.hash.slice(1),id=ids.includes(h)?h:'welcome';
+ ids.forEach(i=>document.getElementById(i).classList.toggle('on',i===id));
+ document.querySelectorAll('#tabs a').forEach(a=>{const on=a.getAttribute('href')==='#'+id;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on&&jump)a.scrollIntoView({block:'nearest',inline:'nearest'})});
+ if(jump&&ids.includes(h))document.querySelector('nav').scrollIntoView({block:'start'});};
+addEventListener('hashchange',()=>show(true));show(false);
+
+const names={welcome:'Welcome',arrival:'Arrival',house:'The house',rules:'House rules',explore:'Explore',checkout:'Check-out',faq:'FAQ',contact:'Contact'};
+const items=[];
+ids.forEach(id=>document.getElementById(id).querySelectorAll('details,.steps li,.rules li,.places article,.note,.wifi,.route,.times,.split p,.contact>div').forEach(el=>{
+ const t=(el.querySelector('summary,h4,b')||el).textContent.trim();
+ items.push({id,el,title:t.slice(0,90),text:el.textContent.replace(/\s+/g,' ').trim()})}));
+const q=document.getElementById('q'),res=document.getElementById('res');
+const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let found=[];
+const go=i=>{const it=found[i];if(!it)return;res.hidden=true;location.hash!=='#'+it.id?location.hash=it.id:show(true);
+ setTimeout(()=>{if(it.el.tagName==='DETAILS')it.el.open=true;it.el.scrollIntoView({block:'center',behavior:'smooth'});it.el.classList.remove('hit');void it.el.offsetWidth;it.el.classList.add('hit')},60)};
+q.addEventListener('input',()=>{const w=norm(q.value).split(/\s+/).filter(x=>x.length>1);
+ if(!w.length){res.hidden=true;return}
+ found=items.map(it=>{const t=norm(it.text),h=norm(it.title);let sc=0;for(const x of w){if(!t.includes(x))return null;sc+=h.includes(x)?3:1}return{...it,sc}}).filter(Boolean).sort((a,b)=>b.sc-a.sc).slice(0,8);
+ res.innerHTML=found.length?found.map((f,i)=>`<button type="button" data-i="${i}"><small>${esc(names[f.id])}</small><b>${esc(f.title)}</b></button>`).join(''):'<p>No match. Try another word, or ask Mirian on WhatsApp.</p>';
+ res.hidden=false});
+res.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go(0)}if(e.key==='Escape')res.hidden=true;if(e.key==='ArrowDown'){const b=res.querySelector('button');if(b){e.preventDefault();b.focus()}}});
+res.addEventListener('keydown',e=>{const b=document.activeElement;if(e.key==='ArrowDown'&&b.nextElementSibling){e.preventDefault();b.nextElementSibling.focus()}if(e.key==='ArrowUp'){e.preventDefault();(b.previousElementSibling||q).focus()}if(e.key==='Escape'){res.hidden=true;q.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))res.hidden=true});
+}
+</script>
+</body>
+</html>
